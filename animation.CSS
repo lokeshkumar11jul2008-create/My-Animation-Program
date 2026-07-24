@@ -1,0 +1,26 @@
+h1{
+    color: brown;
+}
+.box{
+    height: 100px;
+    width: 200px;
+    background-color:pink;
+    animation-name: fontAnimation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+@keyframes fontAnimation {
+    from {
+        background-color: green;
+
+        font-size :20px;
+    }
+    to{
+         background-color: blue;
+        font-size:40px;
+        border-radius: 5%;
+    }
+}
